@@ -1,0 +1,8 @@
+{
+  "name": " YJ Fit Game",
+  "description": "Monochrome Android fitness tracker with real step counter, BLE heart rate, stress and energy logs, and gamified missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

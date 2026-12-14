@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_main_bg">#FF16A34A</color>
+    <color name="emerald_card_bg">#FFFFFFFF</color>
+    <color name="primary_blue">#FF2563EB</color>
+    <color name="secondary_light_blue">#FF475569</color>
+    <color name="button_orange">#FFF97316</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

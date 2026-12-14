@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">YJ Fit Game</string>
+    <string name="brand_wordmark">YJ FIT GAME</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="heart_rate_disconnected">Connect a supported device</string>
+    <string name="stress_clinical_disclaimer">Self-reported estimate only. A phone cannot clinically diagnose or measure medical stress.</string>
+    <string name="step_sensor_unavailable">Hardware step counter sensor is unavailable on this device.</string>
+    <string name="ble_unavailable">Bluetooth Low Energy is unavailable on this device.</string>
+
+    <string name="channel_steps_name">Background Step Counter</string>
+    <string name="channel_steps_desc">Keeps hardware step tracking active while the app is minimized.</string>
+    <string name="channel_reminders_name">Daily Fitness Reminders</string>
+    <string name="channel_reminders_desc">Scheduled daily nudges for movement goals and wellness check-ins.</string>
+</resources>
